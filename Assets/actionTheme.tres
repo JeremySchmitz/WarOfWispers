@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://civqpp1jj7pl7"]
+
+[resource]
+hboxWrapper/base_type = &"HBoxContainer"
+hboxWrapper/constants/separation = -5
+overlap/base_type = &"HBoxContainer"
+overlap/constants/separation = -16

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PositionResource" load_steps=4 format=3 uid="uid://dssx42gn4k8tc"]
+
+[ext_resource type="Resource" uid="uid://cyp0qp4wid82f" path="res://Assets/Custom_Resources/Actions/rally_village_2.tres" id="1_7j5dd"]
+[ext_resource type="Resource" uid="uid://cuesdfjq8huvd" path="res://Assets/Custom_Resources/Actions/switch.tres" id="2_oqabe"]
+[ext_resource type="Script" uid="uid://cnv3yfc1uciu5" path="res://Assets/Custom_Resources/Positions/position.rsc.gd" id="3_yj2yx"]
+
+[resource]
+script = ExtResource("3_yj2yx")
+action1 = ExtResource("1_7j5dd")
+action2 = ExtResource("2_oqabe")
+metadata/_custom_type_script = "uid://cnv3yfc1uciu5"

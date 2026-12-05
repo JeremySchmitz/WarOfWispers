@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://dn4ei5xac6msp"]
+
+[ext_resource type="Script" uid="uid://chfqwuy3t2qcr" path="res://Scripts/unit.gd" id="1_yjw0f"]
+[ext_resource type="Texture2D" uid="uid://dyefljgknxfsb" path="res://Assets/Sprites/banner.png" id="2_c86kq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_c86kq"]
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+
+[node name="unit" type="Node2D"]
+script = ExtResource("1_yjw0f")
+
+[node name="shape_old" type="Polygon2D" parent="."]
+unique_name_in_owner = true
+visible = false
+position = Vector2(0, 6.285)
+scale = Vector2(0.1, 0.1)
+color = Color(0.148735, 0.0974566, 0.00629892, 1)
+polygon = PackedVector2Array(0, 0, 80, 0, 100, 50, 80, 100, 0, 100, -20, 50)
+uv = PackedVector2Array(-316, -51, -256, -50, -229, -6, -251, 32, -315, 30, -344, -4)
+
+[node name="control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 19.0
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="control"]
+layout_mode = 1
+offset_left = -8.33
+offset_right = 34.67
+offset_bottom = 40.0
+theme_override_constants/separation = -6
+
+[node name="shape" type="TextureRect" parent="control/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("2_c86kq")
+
+[node name="label" type="Label" parent="control/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "xs"
+label_settings = SubResource("LabelSettings_c86kq")

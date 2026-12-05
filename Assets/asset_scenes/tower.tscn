@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://e1k643l1bcyv"]
+
+[node name="tower" type="Node2D"]
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+position = Vector2(4, 0)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(9.16192, 1.18799, -2.07895, 14.0526, 1.92105, 14.0526, 1.92105, 56.0526, -3.07895, 58.0526, -3.07895, 65.0526, 19.9211, 65.0526, 19.9211, 58.0526, 15.9211, 56.0526, 15.9211, 14.0526, 21.9211, 14.0526)

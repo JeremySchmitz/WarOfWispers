@@ -1,0 +1,63 @@
+[gd_scene load_steps=7 format=3 uid="uid://sfdg7elxq0ps"]
+
+[ext_resource type="Script" uid="uid://cwjej8ir2i67k" path="res://Scripts/territory.gd" id="1_hmawc"]
+[ext_resource type="PackedScene" uid="uid://dn4ei5xac6msp" path="res://Scenes/unit.tscn" id="2_c826c"]
+[ext_resource type="PackedScene" uid="uid://e1k643l1bcyv" path="res://Scenes/tower.tscn" id="3_iqvx1"]
+[ext_resource type="PackedScene" uid="uid://dgcae72yvqv6w" path="res://Scenes/village.tscn" id="4_glfd1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c826c"]
+size = Vector2(50, 50)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_glfd1"]
+blend_mode = 2
+
+[node name="territory" type="Node2D"]
+script = ExtResource("1_hmawc")
+units = null
+defaultLoyalty = null
+tower = null
+village = null
+
+[node name="shape" type="Polygon2D" parent="."]
+unique_name_in_owner = true
+polygon = PackedVector2Array(0, 0, 50, 0, 50, 50, 0, 50)
+uv = PackedVector2Array(-422, -63, -431, 35, -326, 31, -321, -48)
+
+[node name="unit" parent="." instance=ExtResource("2_c826c")]
+unique_name_in_owner = true
+visible = false
+position = Vector2(12, 13)
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(25, 25)
+shape = SubResource("RectangleShape2D_c826c")
+
+[node name="tower" parent="." instance=ExtResource("3_iqvx1")]
+unique_name_in_owner = true
+visible = false
+position = Vector2(4, 29)
+scale = Vector2(0.3, 0.3)
+
+[node name="village" parent="." instance=ExtResource("4_glfd1")]
+unique_name_in_owner = true
+visible = false
+position = Vector2(32, 38)
+scale = Vector2(0.3, 0.3)
+
+[node name="hilight" type="CanvasGroup" parent="."]
+unique_name_in_owner = true
+visible = false
+
+[node name="hilightShape" type="Polygon2D" parent="hilight"]
+unique_name_in_owner = true
+color = Color(1, 1, 1, 0.984)
+polygon = PackedVector2Array(0, 0, 50, 0, 50, 50, 0, 50)
+uv = PackedVector2Array(-422, -63, -431, 35, -326, 31, -321, -48)
+
+[node name="cutout" type="Polygon2D" parent="hilight"]
+material = SubResource("CanvasItemMaterial_glfd1")
+polygon = PackedVector2Array(4, 3, 4, 46, 46, 46, 46, 3)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

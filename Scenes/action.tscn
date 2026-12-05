@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3 uid="uid://dt35udj0duxps"]
+
+[ext_resource type="Script" uid="uid://cdbqjjkqd74h2" path="res://Scripts/action.gd" id="1_gs257"]
+[ext_resource type="Theme" uid="uid://civqpp1jj7pl7" path="res://Assets/actionTheme.tres" id="2_c0po5"]
+[ext_resource type="Texture2D" uid="uid://d11wylx0vjoel" path="res://Assets/Sprites/x.png" id="4_xipvh"]
+
+[node name="action" type="BoxContainer"]
+custom_minimum_size = Vector2(50, 50)
+offset_right = 50.0
+offset_bottom = 50.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_gs257")
+
+[node name="HBoxContainer_wrapper" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme = ExtResource("2_c0po5")
+theme_type_variation = &"hboxWrapper"
+
+[node name="container_recieve" type="HBoxContainer" parent="HBoxContainer_wrapper"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_c0po5")
+theme_type_variation = &"overlap"
+
+[node name="per" type="TextureRect" parent="HBoxContainer_wrapper"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+texture = ExtResource("4_xipvh")
+
+[node name="container_requirement" type="HBoxContainer" parent="HBoxContainer_wrapper"]
+unique_name_in_owner = true
+layout_mode = 2
+theme = ExtResource("2_c0po5")
+theme_type_variation = &"overlap"

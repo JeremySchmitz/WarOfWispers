@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://spnvd1m0l1b3"]
+
+[ext_resource type="Texture2D" uid="uid://dcrui2eko80co" path="res://Assets/Sprites/person.png" id="1_3drgv"]
+[ext_resource type="Script" uid="uid://cet5487bsn3g1" path="res://Scripts/position.gd" id="1_m78sg"]
+[ext_resource type="Resource" uid="uid://bhp0h30l3hll7" path="res://Assets/Custom_Resources/Positions/position_DF2_A.tres" id="2_ucppn"]
+
+[node name="position" type="BoxContainer"]
+offset_right = 104.0
+offset_bottom = 105.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_m78sg")
+role = ExtResource("2_ucppn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="CenterContainer2" type="CenterContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/CenterContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/CenterContainer2/ColorRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 4
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/CenterContainer2/ColorRect/MarginContainer"]
+layout_mode = 2
+texture = ExtResource("1_3drgv")
+expand_mode = 4
+stretch_mode = 3

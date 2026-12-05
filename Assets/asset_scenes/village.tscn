@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dgcae72yvqv6w"]
+
+[node name="village" type="Node2D"]
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(0.635723, 0.237071, 0, 1)
+polygon = PackedVector2Array(16, 0, 1, 13, 12, 13, 12, 36, 43, 36, 43, 13, 55.3836, 12.886, 39, 0)

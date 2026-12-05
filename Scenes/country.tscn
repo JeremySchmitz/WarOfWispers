@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=3 uid="uid://cua3ndqsdfxwp"]
+
+[ext_resource type="Script" uid="uid://dgqwwhq74vcyi" path="res://Scripts/country.gd" id="1_fypxr"]
+[ext_resource type="Resource" uid="uid://bsoed76mqdc30" path="res://Assets/Custom_Resources/Countries/country_02.tres" id="2_ra058"]
+
+[node name="Country" type="BoxContainer"]
+custom_minimum_size = Vector2(0, 200)
+offset_bottom = 200.0
+script = ExtResource("1_fypxr")
+country = ExtResource("2_ra058")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CenterContainer" type="CenterContainer" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="LabelName" type="Label" parent="CenterContainer/VBoxContainer/CenterContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "arwwra"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+color = Color(0.783523, 0.783523, 0.783523, 1)

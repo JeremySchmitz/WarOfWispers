@@ -1,0 +1,57 @@
+[gd_scene load_steps=2 format=3 uid="uid://dbjymy3luklbf"]
+
+[ext_resource type="PackedScene" uid="uid://sfdg7elxq0ps" path="res://Scenes/territory.tscn" id="1_jjgbg"]
+
+[node name="Main" type="Node2D"]
+
+[node name="territory (0, 0)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+tower = true
+adjacentTerritories = [NodePath("../territory (0, 1)"), NodePath("../territory (1, 0)")]
+
+[node name="territory (0, 1)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(0, 50)
+tower = true
+adjacentTerritories = [NodePath("../territory (0, 0)"), NodePath("../territory (1, 1)"), NodePath("../territory (0, 2)")]
+
+[node name="territory (0, 2)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(0, 100)
+tower = true
+adjacentTerritories = [NodePath("../territory (0, 1)"), NodePath("../territory (1, 2)")]
+
+[node name="territory (1, 0)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(50, 0)
+defaultLoyalty = 1
+tower = true
+village = true
+adjacentTerritories = [NodePath("../territory (0, 0)"), NodePath("../territory (1, 1)"), NodePath("../territory (2, 0)")]
+
+[node name="territory (1, 1)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(50, 50)
+defaultLoyalty = 1
+tower = true
+village = true
+adjacentTerritories = [NodePath("../territory (0, 1)"), NodePath("../territory (1, 0)"), NodePath("../territory (1, 2)"), NodePath("../territory (2, 1)")]
+
+[node name="territory (1, 2)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(50, 100)
+defaultLoyalty = 2
+village = true
+adjacentTerritories = [NodePath("../territory (0, 2)"), NodePath("../territory (1, 1)"), NodePath("../territory (2, 2)")]
+
+[node name="territory (2, 0)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(100, 0)
+defaultLoyalty = 2
+village = true
+adjacentTerritories = [NodePath("../territory (1, 0)"), NodePath("../territory (2, 1)")]
+
+[node name="territory (2, 1)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(100, 50)
+defaultLoyalty = 2
+village = true
+adjacentTerritories = [NodePath("../territory (1, 1)"), NodePath("../territory (2, 0)"), NodePath("../territory (2, 2)")]
+
+[node name="territory (2, 2)" parent="." node_paths=PackedStringArray("adjacentTerritories") instance=ExtResource("1_jjgbg")]
+position = Vector2(100, 100)
+defaultLoyalty = 2
+village = true
+adjacentTerritories = [NodePath("../territory (1, 2)"), NodePath("../territory (2, 1)")]

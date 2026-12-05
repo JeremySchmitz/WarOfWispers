@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ActionResource" load_steps=2 format=3 uid="uid://bqemsjcroa6uq"]
+
+[ext_resource type="Script" uid="uid://byyc6oscdn33" path="res://Assets/Custom_Resources/Actions/action.rsc.gd" id="1_umd8u"]
+
+[resource]
+script = ExtResource("1_umd8u")
+type = 1
+subType = 1
+count = 4
+perCount = 0
+metadata/_custom_type_script = "uid://byyc6oscdn33"

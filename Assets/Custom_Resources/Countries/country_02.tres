@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CountryResource" load_steps=5 format=3 uid="uid://bsoed76mqdc30"]
+
+[ext_resource type="Resource" uid="uid://cedex3wy0bnlg" path="res://Assets/Custom_Resources/Positions/position_RF2_DF2.tres" id="1_tsxqp"]
+[ext_resource type="Resource" uid="uid://25nyfub7t7un" path="res://Assets/Custom_Resources/Positions/position_A_0.tres" id="2_tsxqp"]
+[ext_resource type="Resource" uid="uid://dssx42gn4k8tc" path="res://Assets/Custom_Resources/Positions/position_RV2_S.tres" id="3_0ntci"]
+[ext_resource type="Script" uid="uid://ca4gjnffqpo4q" path="res://Assets/Custom_Resources/Countries/country.rsc.gd" id="4_45rp8"]
+
+[resource]
+script = ExtResource("4_45rp8")
+name = "Country Two"
+position1 = ExtResource("1_tsxqp")
+position2 = ExtResource("2_tsxqp")
+position3 = ExtResource("1_tsxqp")
+position4 = ExtResource("3_0ntci")
+color = Color(0, 0.882153, 0.736162, 1)
+metadata/_custom_type_script = "uid://ca4gjnffqpo4q"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PositionResource" load_steps=4 format=3 uid="uid://dq4kr5u8b51tp"]
+
+[ext_resource type="Resource" uid="uid://pf41iqu6yljh" path="res://Assets/Custom_Resources/Actions/attack.tres" id="1_kkpcy"]
+[ext_resource type="Resource" uid="uid://cuesdfjq8huvd" path="res://Assets/Custom_Resources/Actions/switch.tres" id="2_q4bxx"]
+[ext_resource type="Script" uid="uid://cnv3yfc1uciu5" path="res://Assets/Custom_Resources/Positions/position.rsc.gd" id="3_7kp12"]
+
+[resource]
+script = ExtResource("3_7kp12")
+action1 = ExtResource("1_kkpcy")
+action2 = ExtResource("2_q4bxx")
+metadata/_custom_type_script = "uid://cnv3yfc1uciu5"
